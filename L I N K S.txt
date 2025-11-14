@@ -1,0 +1,16 @@
+Getting Started
+Spicetify is a multiplatform command-line tool to customize the official Spotify client.
+
+Installation
+Windows
+
+Powershell (pre-built binary)
+---------------------------------------------------------------------------------
+iwr -useb https://raw.githubusercontent.com/spicetify/cli/main/install.ps1 | iex
+---------------------------------------------------------------------------------
+
+Also run the following if you would like to install the Spicetify Marketplace, which gives you access to a tab in Spotify's sidebar that allows you to search for and install themes, extensions, and snippets.
+
+----------------------------------------------------------------------------------------------------
+iwr -useb https://raw.githubusercontent.com/spicetify/marketplace/main/resources/install.ps1 | iex
+----------------------------------------------------------------------------------------------------
